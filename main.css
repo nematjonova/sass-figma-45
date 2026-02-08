@@ -1,0 +1,267 @@
+@charset "UTF-8";
+body {
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  font-family: "Satoshi " sans-serif;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: black;
+}
+
+@font-face {
+  font-family: "Satoshi " sans-serif;
+  src: url("fonts/IntegralCF-Bold.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+/* Agar bold versiyasi bo‘lsa */
+@font-face {
+  font-family: "Satoshi " sans-serif;
+  src: url("fonts/IntegralCF-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+}
+section {
+  padding: 30px 100px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+section .filter {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 20px 24px;
+  border: 1px solid rgba(0, 0, 0, 0.1019607843);
+  width: 295px;
+  height: 1320px;
+  top: 204px;
+  left: 100px;
+  opacity: 1;
+  border-radius: 20px;
+  border-width: 1px;
+  padding-top: 20px;
+  padding-right: 24px;
+  padding-bottom: 20px;
+  padding-left: 24px;
+}
+section .filter .bigbtn {
+  background-color: black;
+  color: aliceblue;
+}
+section .filter button {
+  padding: 10px 20px;
+  border-radius: 62px;
+  border: none;
+  color: rgba(0, 0, 0, 0.6);
+}
+section .filter .color {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+section .filter .cost {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+section .filter .t-shirt {
+  display: flex;
+  justify-content: space-between;
+}
+section .section {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  padding: 4rem;
+}
+section .section h4 {
+  font-family: "Satoshi " sans-serif;
+  font-weight: 700px;
+  font-style: Bold;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+section .section p {
+  font-family: "Satoshi " sans-serif;
+  font-weight: 700px;
+  font-style: Bold;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+section .section .words {
+  display: flex;
+  gap: 428px;
+  align-items: center;
+}
+section .section .words .p {
+  display: flex;
+  gap: 5px;
+  font-family: "Satoshi " sans-serif;
+  font-weight: 700px;
+  font-style: Bold;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+section .section .minicard img {
+  border-radius: 20px;
+}
+section .section .minicard {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+section .section .card {
+  gap: 33px;
+  display: flex;
+}
+
+main {
+  background-color: black;
+  text-align: center;
+  justify-content: center;
+  display: flex;
+  padding: 9px 544px;
+}
+main p {
+  font-family: "Satoshi " sans-serif;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: white;
+}
+main p span {
+  text-decoration: underline;
+  text-decoration-style: solid;
+  text-decoration-thickness: 0%;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 37px 100px;
+}
+nav .links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+nav .search {
+  padding: 12px 16px;
+  width: 577px;
+  height: 48px;
+  border-radius: 62px;
+  gap: 12px;
+  border: none;
+  display: flex;
+  align-items: center;
+}
+nav .search p {
+  color: rgba(0, 0, 0, 0.4);
+  font-family: "Satoshi " sans-serif;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+nav .hamburger {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.footcard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 43px 64px;
+  background-color: #000000;
+  border-radius: 20px;
+  width: 1100px;
+  margin-left: 100px;
+}
+.footcard h1 {
+  color: white;
+}
+.footcard .btn1 button {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  gap: 12px;
+  border-radius: 62px;
+  border: none;
+  background-color: white;
+  width: 349px;
+  color: rgba(0, 0, 0, 0.4);
+}
+.footcard .btn2 button {
+  padding: 12px 100px;
+  margin-top: 12px;
+  text-align: center;
+  gap: 12px;
+  border-radius: 62px;
+  border: none;
+  background-color: white;
+  width: 349px;
+  color: black;
+}
+
+footer {
+  padding: 140px 101px;
+  background-color: #F0F0F0;
+  height: 399px;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+footer h3 {
+  font-family: "Satoshi " sans-serif;
+  font-weight: 500px;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 18px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+footer p {
+  color: rgba(0, 0, 0, 0.6);
+  font-family: "Satoshi " sans-serif;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 19px;
+  letter-spacing: 0px;
+}
+footer .foottext {
+  display: flex;
+  gap: 114px;
+}
+footer .end {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/*# sourceMappingURL=main.css.map */
